@@ -1,0 +1,147 @@
+{
+  "origem": "/home/catata/Documentos/Periimplant_OBB/Dataset_periimplant_bone_loss_obb/train/images/Peri-Implantitis-review-ramsey-amin-dds_jpg.rf.3f620ce278a95105ba75fa6837b44327.jpg",
+  "divisao": "train",
+  "pesos_modelo": "/home/catata/Documentos/Periimplant_OBB/runs/obb/train/weights/best.pt",
+  "sha256_modelo": "7df173c7d9ae349dac1e1920932eb9e8a1b35ce0e28f32c0b6ce4573b4b66a00",
+  "gerado_em": "2026-11-30T18:41:30.555292-05:00",
+  "confianca_minima": 0.5,
+  "distancia_maxima_associacao": 0.5,
+  "margem_horizontal_por_lado": 0.9,
+  "margem_vertical_por_extremidade": 0.01,
+  "num_implantes_detectados": 1,
+  "confianca_implante": 0.9014290571212769,
+  "vertices_implante_original": [
+    [
+      428.28216552734375,
+      207.97811889648438
+    ],
+    [
+      492.64202880859375,
+      187.30123901367188
+    ],
+    [
+      434.77752685546875,
+      7.189461708068848
+    ],
+    [
+      370.41766357421875,
+      27.866355895996094
+    ]
+  ],
+  "perdas_associadas": [
+    {
+      "indice_perda": 0,
+      "confianca": 0.9126794934272766,
+      "vertices": [
+        [
+          470.2996826171875,
+          193.91094970703125
+        ],
+        [
+          502.445556640625,
+          193.45223999023438
+        ],
+        [
+          501.64971923828125,
+          137.68048095703125
+        ],
+        [
+          469.50384521484375,
+          138.13919067382812
+        ]
+      ],
+      "distancia_pixels": 0.0,
+      "distancia_normalizada": 0.0,
+      "fracao_sobreposicao": 0.45304091091739684
+    },
+    {
+      "indice_perda": 2,
+      "confianca": 0.864403247833252,
+      "vertices": [
+        [
+          394.55230712890625,
+          191.6974334716797
+        ],
+        [
+          424.8134765625,
+          191.4453887939453
+        ],
+        [
+          424.466064453125,
+          149.73561096191406
+        ],
+        [
+          394.20489501953125,
+          149.98765563964844
+        ]
+      ],
+      "distancia_pixels": 0.0,
+      "distancia_normalizada": 0.0,
+      "fracao_sobreposicao": 0.27582496992447253
+    }
+  ],
+  "angulo_rotacao": -17.810651318277507,
+  "vertices_rotacionados": [
+    [
+      489.72997537995167,
+      329.17309908073065
+    ],
+    [
+      557.32971919063,
+      329.1731088583306
+    ],
+    [
+      557.32971919063,
+      139.9944818666264
+    ],
+    [
+      489.7299710044133,
+      139.99448570853355
+    ]
+  ],
+  "limites_recorte": [
+    428,
+    138,
+    619,
+    332
+  ],
+  "matriz_rotacao": [
+    [
+      0.9520725473575895,
+      -0.30587230108009217,
+      145.58902885968536
+    ],
+    [
+      0.30587230108009217,
+      0.9520725473575895,
+      0.16319014690162703
+    ]
+  ],
+  "matriz_original_para_recorte": [
+    [
+      0.9520725473575895,
+      -0.30587230108009217,
+      -282.41097114031464
+    ],
+    [
+      0.30587230108009217,
+      0.9520725473575895,
+      -137.83680985309837
+    ]
+  ],
+  "matriz_recorte_para_original": [
+    [
+      0.9520725473575895,
+      0.30587230108009217,
+      311.0361948985964
+    ],
+    [
+      -0.30587230108009217,
+      0.9520725473575895,
+      44.84894908353152
+    ]
+  ],
+  "arquivo_saida": "/home/catata/Documentos/Periimplant_OBB/implantes_com_perda/train__Peri-Implantitis-review-ramsey-amin-dds_jpg.rf.3f620ce278a95105ba75fa6837b44327.png",
+  "arquivo_mascara": "/home/catata/Documentos/Periimplant_OBB/implantes_com_perda/_mascaras_validas/train__Peri-Implantitis-review-ramsey-amin-dds_jpg.rf.3f620ce278a95105ba75fa6837b44327.png",
+  "arquivo_metadados": "/home/catata/Documentos/Periimplant_OBB/implantes_com_perda/_metadados/train__Peri-Implantitis-review-ramsey-amin-dds_jpg.rf.3f620ce278a95105ba75fa6837b44327.json"
+}

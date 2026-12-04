@@ -1,0 +1,147 @@
+{
+  "origem": "/home/catata/Documentos/Periimplant_OBB/Dataset_periimplant_bone_loss_obb/train/images/Case-2-Exemplary-X-ray-of-a-localized-peri-implantitis-The-residual-dentition-and-the_png.rf.f52f503c50945969f7f75449076cdd68.jpg",
+  "divisao": "train",
+  "pesos_modelo": "/home/catata/Documentos/Periimplant_OBB/runs/obb/train/weights/best.pt",
+  "sha256_modelo": "7df173c7d9ae349dac1e1920932eb9e8a1b35ce0e28f32c0b6ce4573b4b66a00",
+  "gerado_em": "2026-11-30T18:41:30.444972-05:00",
+  "confianca_minima": 0.5,
+  "distancia_maxima_associacao": 0.5,
+  "margem_horizontal_por_lado": 0.9,
+  "margem_vertical_por_extremidade": 0.01,
+  "num_implantes_detectados": 1,
+  "confianca_implante": 0.950311541557312,
+  "vertices_implante_original": [
+    [
+      79.94482421875,
+      189.8516387939453
+    ],
+    [
+      134.0030059814453,
+      183.7971649169922
+    ],
+    [
+      117.99497985839844,
+      40.86774444580078
+    ],
+    [
+      63.936798095703125,
+      46.92223358154297
+    ]
+  ],
+  "perdas_associadas": [
+    {
+      "indice_perda": 1,
+      "confianca": 0.9200156331062317,
+      "vertices": [
+        [
+          42.699806213378906,
+          184.20651245117188
+        ],
+        [
+          86.51537322998047,
+          183.88775634765625
+        ],
+        [
+          85.76216888427734,
+          80.3553466796875
+        ],
+        [
+          41.94660186767578,
+          80.67410278320312
+        ]
+      ],
+      "distancia_pixels": 0.0,
+      "distancia_normalizada": 0.0,
+      "fracao_sobreposicao": 0.288696015188624
+    },
+    {
+      "indice_perda": 2,
+      "confianca": 0.9053592681884766,
+      "vertices": [
+        [
+          112.05558776855469,
+          182.1826171875
+        ],
+        [
+          150.6901092529297,
+          182.07345581054688
+        ],
+        [
+          150.39979553222656,
+          79.30725860595703
+        ],
+        [
+          111.76527404785156,
+          79.4164047241211
+        ]
+      ],
+      "distancia_pixels": 0.0,
+      "distancia_normalizada": 0.0,
+      "fracao_sobreposicao": 0.41806532256604706
+    }
+  ],
+  "angulo_rotacao": -6.390468009430606,
+  "vertices_rotacionados": [
+    [
+      93.77181581439817,
+      198.27121966573222
+    ],
+    [
+      148.16798911192936,
+      198.27123595888133
+    ],
+    [
+      148.1679891119294,
+      54.44816362141951
+    ],
+    [
+      93.77181411603998,
+      54.448162492248194
+    ]
+  ],
+  "limites_recorte": [
+    44,
+    53,
+    198,
+    200
+  ],
+  "matriz_rotacao": [
+    [
+      0.9937864498946761,
+      -0.11130360284256872,
+      35.45490416992478
+    ],
+    [
+      0.11130360284256872,
+      0.9937864498946761,
+      0.7010865778482067
+    ]
+  ],
+  "matriz_original_para_recorte": [
+    [
+      0.9937864498946761,
+      -0.11130360284256872,
+      -8.54509583007522
+    ],
+    [
+      0.11130360284256872,
+      0.9937864498946761,
+      -52.29891342215179
+    ]
+  ],
+  "matriz_recorte_para_original": [
+    [
+      0.9937864498946761,
+      0.11130360284256872,
+      14.313057937617323
+    ],
+    [
+      -0.11130360284256872,
+      0.9937864498946761,
+      51.022851550626875
+    ]
+  ],
+  "arquivo_saida": "/home/catata/Documentos/Periimplant_OBB/implantes_com_perda/train__Case-2-Exemplary-X-ray-of-a-localized-peri-implantitis-The-residual-dentition-and-the_png.rf.f52f503c50945969f7f75449076cdd68.png",
+  "arquivo_mascara": "/home/catata/Documentos/Periimplant_OBB/implantes_com_perda/_mascaras_validas/train__Case-2-Exemplary-X-ray-of-a-localized-peri-implantitis-The-residual-dentition-and-the_png.rf.f52f503c50945969f7f75449076cdd68.png",
+  "arquivo_metadados": "/home/catata/Documentos/Periimplant_OBB/implantes_com_perda/_metadados/train__Case-2-Exemplary-X-ray-of-a-localized-peri-implantitis-The-residual-dentition-and-the_png.rf.f52f503c50945969f7f75449076cdd68.json"
+}

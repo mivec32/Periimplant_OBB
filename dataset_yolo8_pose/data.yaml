@@ -1,0 +1,16 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+kpt_shape: [6, 3]
+flip_idx: [0, 1, 2, 3, 4, 5]
+
+nc: 2
+names: ['lower implant', 'upper implant']
+
+roboflow:
+  workspace: elmers-workspace
+  project: bone_loss_v1
+  version: 3
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/elmers-workspace/bone_loss_v1/dataset/3

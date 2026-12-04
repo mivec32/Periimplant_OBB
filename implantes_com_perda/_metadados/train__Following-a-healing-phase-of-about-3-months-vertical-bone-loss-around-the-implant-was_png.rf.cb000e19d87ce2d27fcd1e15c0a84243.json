@@ -1,0 +1,147 @@
+{
+  "origem": "/home/catata/Documentos/Periimplant_OBB/Dataset_periimplant_bone_loss_obb/train/images/Following-a-healing-phase-of-about-3-months-vertical-bone-loss-around-the-implant-was_png.rf.cb000e19d87ce2d27fcd1e15c0a84243.jpg",
+  "divisao": "train",
+  "pesos_modelo": "/home/catata/Documentos/Periimplant_OBB/runs/obb/train/weights/best.pt",
+  "sha256_modelo": "7df173c7d9ae349dac1e1920932eb9e8a1b35ce0e28f32c0b6ce4573b4b66a00",
+  "gerado_em": "2026-11-30T18:41:30.510306-05:00",
+  "confianca_minima": 0.5,
+  "distancia_maxima_associacao": 0.5,
+  "margem_horizontal_por_lado": 0.9,
+  "margem_vertical_por_extremidade": 0.01,
+  "num_implantes_detectados": 1,
+  "confianca_implante": 0.9220038652420044,
+  "vertices_implante_original": [
+    [
+      272.7251281738281,
+      560.7180786132812
+    ],
+    [
+      382.5899963378906,
+      532.4791870117188
+    ],
+    [
+      304.7364807128906,
+      229.58567810058594
+    ],
+    [
+      194.87161254882812,
+      257.82452392578125
+    ]
+  ],
+  "perdas_associadas": [
+    {
+      "indice_perda": 0,
+      "confianca": 0.9295715689659119,
+      "vertices": [
+        [
+          197.96893310546875,
+          541.9871826171875
+        ],
+        [
+          280.0771789550781,
+          541.09375
+        ],
+        [
+          278.36138916015625,
+          383.405517578125
+        ],
+        [
+          196.25314331054688,
+          384.2989501953125
+        ]
+      ],
+      "distancia_pixels": 0.0,
+      "distancia_normalizada": 0.0,
+      "fracao_sobreposicao": 0.38625911378224587
+    },
+    {
+      "indice_perda": 2,
+      "confianca": 0.9024032354354858,
+      "vertices": [
+        [
+          328.4956359863281,
+          542.5223999023438
+        ],
+        [
+          433.0178527832031,
+          539.8289184570312
+        ],
+        [
+          428.3520812988281,
+          358.7726135253906
+        ],
+        [
+          323.8298645019531,
+          361.4661560058594
+        ]
+      ],
+      "distancia_pixels": 0.0,
+      "distancia_normalizada": 0.0,
+      "fracao_sobreposicao": 0.33064149050602865
+    }
+  ],
+  "angulo_rotacao": -14.414847106181142,
+  "vertices_rotacionados": [
+    [
+      342.0128113483149,
+      611.5213696585826
+    ],
+    [
+      455.44880323620805,
+      611.5213312003691
+    ],
+    [
+      455.4487918405995,
+      298.78238633473444
+    ],
+    [
+      342.012811348315,
+      298.78238045768103
+    ]
+  ],
+  "limites_recorte": [
+    239,
+    295,
+    558,
+    615
+  ],
+  "matriz_rotacao": [
+    [
+      0.9685186853786337,
+      -0.24894086862635273,
+      217.45907428416933
+    ],
+    [
+      0.24894086862635273,
+      0.9685186853786337,
+      0.5630029881879608
+    ]
+  ],
+  "matriz_original_para_recorte": [
+    [
+      0.9685186853786337,
+      -0.24894086862635273,
+      -21.540925715830667
+    ],
+    [
+      0.24894086862635273,
+      0.9685186853786337,
+      -294.436997011812
+    ]
+  ],
+  "matriz_recorte_para_original": [
+    [
+      0.968518685378634,
+      0.24894086862635278,
+      94.16019084799045
+    ],
+    [
+      -0.24894086862635278,
+      0.968518685378634,
+      279.8053165139983
+    ]
+  ],
+  "arquivo_saida": "/home/catata/Documentos/Periimplant_OBB/implantes_com_perda/train__Following-a-healing-phase-of-about-3-months-vertical-bone-loss-around-the-implant-was_png.rf.cb000e19d87ce2d27fcd1e15c0a84243.png",
+  "arquivo_mascara": "/home/catata/Documentos/Periimplant_OBB/implantes_com_perda/_mascaras_validas/train__Following-a-healing-phase-of-about-3-months-vertical-bone-loss-around-the-implant-was_png.rf.cb000e19d87ce2d27fcd1e15c0a84243.png",
+  "arquivo_metadados": "/home/catata/Documentos/Periimplant_OBB/implantes_com_perda/_metadados/train__Following-a-healing-phase-of-about-3-months-vertical-bone-loss-around-the-implant-was_png.rf.cb000e19d87ce2d27fcd1e15c0a84243.json"
+}

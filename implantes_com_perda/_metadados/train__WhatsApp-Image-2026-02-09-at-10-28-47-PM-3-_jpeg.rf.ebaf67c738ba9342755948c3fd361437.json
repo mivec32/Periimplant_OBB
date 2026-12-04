@@ -1,0 +1,147 @@
+{
+  "origem": "/home/catata/Documentos/Periimplant_OBB/Dataset_periimplant_bone_loss_obb/train/images/WhatsApp-Image-2026-02-09-at-10-28-47-PM-3-_jpeg.rf.ebaf67c738ba9342755948c3fd361437.jpg",
+  "divisao": "train",
+  "pesos_modelo": "/home/catata/Documentos/Periimplant_OBB/runs/obb/train/weights/best.pt",
+  "sha256_modelo": "7df173c7d9ae349dac1e1920932eb9e8a1b35ce0e28f32c0b6ce4573b4b66a00",
+  "gerado_em": "2026-11-30T18:41:30.660125-05:00",
+  "confianca_minima": 0.5,
+  "distancia_maxima_associacao": 0.5,
+  "margem_horizontal_por_lado": 0.9,
+  "margem_vertical_por_extremidade": 0.01,
+  "num_implantes_detectados": 1,
+  "confianca_implante": 0.8862153887748718,
+  "vertices_implante_original": [
+    [
+      126.99891662597656,
+      105.99412536621094
+    ],
+    [
+      170.3385772705078,
+      108.29502868652344
+    ],
+    [
+      175.8460235595703,
+      4.557161331176758
+    ],
+    [
+      132.50636291503906,
+      2.2562544345855713
+    ]
+  ],
+  "perdas_associadas": [
+    {
+      "indice_perda": 1,
+      "confianca": 0.8157990574836731,
+      "vertices": [
+        [
+          125.040283203125,
+          102.76748657226562
+        ],
+        [
+          135.04989624023438,
+          102.78416442871094
+        ],
+        [
+          135.139892578125,
+          48.763763427734375
+        ],
+        [
+          125.13027954101562,
+          48.74708557128906
+        ]
+      ],
+      "distancia_pixels": 0.0,
+      "distancia_normalizada": 0.0,
+      "fracao_sobreposicao": 0.6484778654631794
+    },
+    {
+      "indice_perda": 2,
+      "confianca": 0.802390456199646,
+      "vertices": [
+        [
+          168.8537139892578,
+          103.98258209228516
+        ],
+        [
+          180.1520538330078,
+          103.88866424560547
+        ],
+        [
+          179.92308044433594,
+          76.34093475341797
+        ],
+        [
+          168.62474060058594,
+          76.43485260009766
+        ]
+      ],
+      "distancia_pixels": 0.0,
+      "distancia_normalizada": 0.0,
+      "fracao_sobreposicao": 0.2266425321356443
+    }
+  ],
+  "angulo_rotacao": 3.038981405608723,
+  "vertices_rotacionados": [
+    [
+      132.72212246248634,
+      112.21762340956174
+    ],
+    [
+      176.12281762826169,
+      112.21762300991173
+    ],
+    [
+      176.1228178178594,
+      8.33366328531129
+    ],
+    [
+      132.72212246248634,
+      8.333660113711932
+    ]
+  ],
+  "limites_recorte": [
+    93,
+    7,
+    216,
+    114
+  ],
+  "matriz_rotacao": [
+    [
+      0.9985936966631856,
+      0.05301536555144625,
+      0.28248753413719596
+    ],
+    [
+      -0.05301536555144625,
+      0.9985936966631856,
+      13.105451925099818
+    ]
+  ],
+  "matriz_original_para_recorte": [
+    [
+      0.9985936966631856,
+      0.05301536555144625,
+      -92.71751246586281
+    ],
+    [
+      -0.05301536555144625,
+      0.9985936966631856,
+      6.105451925099818
+    ]
+  ],
+  "matriz_recorte_para_original": [
+    [
+      0.9985936966631859,
+      -0.053015365551446265,
+      92.91080628436691
+    ],
+    [
+      0.053015365551446265,
+      0.9985936966631859,
+      -1.1814129912862983
+    ]
+  ],
+  "arquivo_saida": "/home/catata/Documentos/Periimplant_OBB/implantes_com_perda/train__WhatsApp-Image-2026-02-09-at-10-28-47-PM-3-_jpeg.rf.ebaf67c738ba9342755948c3fd361437.png",
+  "arquivo_mascara": "/home/catata/Documentos/Periimplant_OBB/implantes_com_perda/_mascaras_validas/train__WhatsApp-Image-2026-02-09-at-10-28-47-PM-3-_jpeg.rf.ebaf67c738ba9342755948c3fd361437.png",
+  "arquivo_metadados": "/home/catata/Documentos/Periimplant_OBB/implantes_com_perda/_metadados/train__WhatsApp-Image-2026-02-09-at-10-28-47-PM-3-_jpeg.rf.ebaf67c738ba9342755948c3fd361437.json"
+}

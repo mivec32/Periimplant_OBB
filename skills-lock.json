@@ -1,0 +1,40 @@
+{
+  "version": 2,
+  "skills": {
+    "citation-verification": {
+      "source": "KalarisLabs/research-agent-skills",
+      "commit": "a74b0dbe5fa865d73b9f250ba5b0c9f107bd1baa",
+      "sourceType": "github",
+      "skillPath": "skills/citation-verification/SKILL.md",
+      "computedHash": "7a4e2e8f38da6554ed3e33a206830621dc797b161be0e672d6cc7c26e21a67a0"
+    },
+    "experimental-design": {
+      "source": "KalarisLabs/research-agent-skills",
+      "commit": "a74b0dbe5fa865d73b9f250ba5b0c9f107bd1baa",
+      "sourceType": "github",
+      "skillPath": "skills/experimental-design/SKILL.md",
+      "computedHash": "ccd15bf9d3635c2f5055b50bcdd18a3bc056ca750b79b2578a0f5ae346d40068"
+    },
+    "reproducibility-statement": {
+      "source": "KalarisLabs/research-agent-skills",
+      "commit": "a74b0dbe5fa865d73b9f250ba5b0c9f107bd1baa",
+      "sourceType": "github",
+      "skillPath": "skills/reproducibility-statement/SKILL.md",
+      "computedHash": "c45f94a25ee9696edbf72e1f0323f5eeb6fc9d85c5ebb0781a4871a55dea7b4f"
+    },
+    "scientific-critical-thinking": {
+      "source": "KalarisLabs/research-agent-skills",
+      "commit": "a74b0dbe5fa865d73b9f250ba5b0c9f107bd1baa",
+      "sourceType": "github",
+      "skillPath": "skills/scientific-critical-thinking/SKILL.md",
+      "computedHash": "357abe84bfda0fcdbda123251d25183dcc9f5c4cd76096bf89e331d94b8b9556"
+    },
+    "statistical-analysis": {
+      "source": "KalarisLabs/research-agent-skills",
+      "commit": "a74b0dbe5fa865d73b9f250ba5b0c9f107bd1baa",
+      "sourceType": "github",
+      "skillPath": "skills/statistical-analysis/SKILL.md",
+      "computedHash": "2831a99f631a338c08e1cc1958d58d9d26e8f4a65fb5bebc771f5e7631929ac0"
+    }
+  }
+}
